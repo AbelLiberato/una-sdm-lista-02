@@ -1,0 +1,19 @@
+{
+  "deposito": "Central de Ferramentas",
+  "pecas": [
+    {
+      "id": 1,
+      "nome": "Martelo",
+      "categoria": "Manual",
+      "quantidade": 15,
+      "disponivel": true
+    },
+    {
+      "id": 2,
+      "nome": "Furadeira",
+      "categoria": "Elétrica",
+      "quantidade": 5,
+      "disponivel": true
+    }
+  ]
+}

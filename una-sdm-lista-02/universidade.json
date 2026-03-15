@@ -1,0 +1,16 @@
+{
+  "nome": "Universidade UNA",
+  "cidade": "Belo Horizonte",
+  "cursos": [
+    {
+      "nome": "Sistemas de Informação",
+      "duracaoAnos": 4,
+      "modalidade": "Presencial"
+    },
+    {
+      "nome": "Engenharia de Software",
+      "duracaoAnos": 4,
+      "modalidade": "Presencial"
+    }
+  ]
+}

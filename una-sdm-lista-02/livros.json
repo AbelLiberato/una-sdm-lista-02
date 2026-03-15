@@ -1,0 +1,19 @@
+{
+  "biblioteca": "Biblioteca Central",
+  "livros": [
+    {
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "anoPublicacao": 2008,
+      "genero": "Programação",
+      "disponivel": true
+    },
+    {
+      "titulo": "O Senhor dos Anéis",
+      "autor": "J.R.R. Tolkien",
+      "anoPublicacao": 1954,
+      "genero": "Fantasia",
+      "disponivel": true
+    }
+  ]
+}

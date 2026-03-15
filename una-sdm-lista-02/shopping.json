@@ -1,0 +1,16 @@
+{
+  "nome": "Shopping Central",
+  "cidade": "Belo Horizonte",
+  "lojas": [
+    {
+      "nome": "Magazine Tech",
+      "categoria": "Eletrônicos",
+      "andar": 1
+    },
+    {
+      "nome": "Moda Brasil",
+      "categoria": "Roupas",
+      "andar": 2
+    }
+  ]
+}
